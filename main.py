@@ -26,10 +26,12 @@
 #                              \('-') 
 #                                 |_|\
 #                                 | |
-from flask import request, jsonify
+from flask import Flask, request, jsonify
 import requests
 import time
 from typing import Dict, Any
+
+app = Flask(__name__)
 
 class Handler:
 
